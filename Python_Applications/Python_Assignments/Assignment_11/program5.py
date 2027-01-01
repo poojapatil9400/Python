@@ -1,15 +1,18 @@
-def sumofDigits(no):
-    ans = 0
+def reverseno(no):
+    
+    rev = 0
     while no != 0:
-        res = no % 10
-        ans = ans + res
+        digit = no % 10
+        rev = (rev*10)+digit
         no = no //10
-    return ans 
+    return rev
 
 def main():
     a = int(input("Enter a number : "))
-    iret =  sumofDigits(a)
+    iret =  reverseno(a)
     print (iret)
+
 
 if __name__ == "__main__":
     main()
+
